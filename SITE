@@ -1,0 +1,4 @@
+git clone <https://lovable.dev/projects/ebe02ccc-19d9-448a-a431-9e5ff3ecdeb7>
+cd <pasta>
+npm install
+npm run dev
